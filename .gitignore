@@ -2,3 +2,5 @@
 vendor/
 composer.phar
 composer.lock
+config.bat
+node_modules
